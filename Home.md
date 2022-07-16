@@ -1,8 +1,6 @@
-# Welcome to the DingoLingo wiki!
+# Welcome to the DandelionMusic wiki!
 
 Please check the available pages before creating an issue. This wiki expands on and documents some features not listed in the readme. Feel free to recommend page suggestions.
-
-My discord: BingoDingo#0001
 
 ## FAQ
 
