@@ -5,6 +5,7 @@ Found in `/config/config.py`
 
 `BOT_TOKEN`
 - Your bot's authentication token for connecting to Discord. Do not share this with anyone.
+By default it's loaded from `BOT_TOKEN` environment variable.
 
 `SPOTIFY_ID & SPOTIFY_SECRET`
 - Your bot's authentication tokens for connecting to Spotify. Do not share this with anyone.
@@ -20,6 +21,11 @@ Found in `/config/config.py`
 
 `MAX_SONG_PRELOAD`
 - Setting for the maximum amount of songs to preload and show in the queue command. Maximum value of 25.
+
+`DATABASE`
+- For advanced users. Database used as settings storage.
+Defaults to sqlite `settings.db` file, but any SQL Alchemy-supported async-compatible url may be used.
+Table will be created automatically, and data from legacy `settings.json` (if present) will be moved to DB.
 
 `GLOBAL_DISABLE_AUTOJOIN_VC`
 - Disable the VC autojoin entirely and prevent per guild setting change. True/False

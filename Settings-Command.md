@@ -1,7 +1,5 @@
 # Per server configuration options
-Settings are stored in `/musicbot/generated/settings.json`
-
-Backup this file before an update to prevent loss of your settings.
+Settings are now stored in `settings.db` by default.
 
 ## Command Usage
 `d!settings setting_name value`
