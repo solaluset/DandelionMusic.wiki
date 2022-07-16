@@ -30,7 +30,7 @@ Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 
 `button_emote`
 - Emote to use for the button play feature. Button play will be disabled until this is set.
-- Given value must be a valid emote name.
+- Given value can be any standard or guild emote.
 - Other values: unset (disables button play feature)
 
 `default_volume`
