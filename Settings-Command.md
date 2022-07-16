@@ -4,9 +4,9 @@ Settings are stored in `/musicbot/generated/settings.json`
 Backup this file before an update to prevent loss of your settings.
 
 ## Command Usage
-`$settings setting_name value`
+`d!settings setting_name value`
 
-Replace with your set command prefix. Aliases include `$setting` and `$set`
+Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 
 ## Setting Details
 
