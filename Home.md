@@ -15,7 +15,7 @@ Probably. If I feel it fits within the projects goals and is a useful improvemen
 
 > How often does this project get updated?
 
-With the exception of emergency patches, feature updates are infrequent but large. I can only do so much alone.
+It's in active development right now.
 
 > How do I get the bot to play 18+ videos?
 
