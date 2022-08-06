@@ -8,12 +8,6 @@ Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 
 ## Setting Details
 
-`default_nickname`
-- The nickname for the server.
-- Given value must be under 32 characters to comply with character limit.
-- Other values: unset
-
-
 `command_channel`
 - The text channel to use for bot commands. When this is set, the bot will only accept commands from this channel.
 - Given value must be a valid text channel name.
