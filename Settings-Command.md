@@ -10,12 +10,12 @@ Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 
 `command_channel`
 - The text channel to use for bot commands. When this is set, the bot will only accept commands from this channel.
-- Given value must be a valid text channel name.
+- Given value must be a valid text channel name/mention/id.
 - Other values: unset
 
 `start_voice_channel`
 - The voice channel the bot will join on start. By default the bot will join the first voice channel.
-- Given value must be a valid voice channel name.
+- Given value must be a valid voice channel name/mention/id.
 - Other values: unset
 
 `user_must_be_in_vc`
