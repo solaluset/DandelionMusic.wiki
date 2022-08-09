@@ -34,3 +34,7 @@ Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 `vc_timeout`
 - Enable or disable the VC timeout feature
 - Given value must be `true` or `false`.
+
+`announce_songs`
+- Enable or disable announcing of every song that starts playing.
+- Given value must be `true` or `false`.
