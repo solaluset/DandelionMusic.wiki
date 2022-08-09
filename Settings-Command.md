@@ -9,7 +9,7 @@ Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 ## Setting Details
 
 `command_channel`
-- The text channel to use for bot commands. When this is set, the bot will only accept commands from this channel.
+- The text or voice channel to use for bot commands. When this is set, the bot will only accept commands from this channel.
 - Given value must be a valid text channel name/mention/id.
 - Other values: unset
 
