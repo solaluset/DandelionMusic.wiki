@@ -13,6 +13,15 @@ By default it's loaded from `BOT_TOKEN` environment variable.
 `BOT_PREFIX`
 - The command prefix your bot will use
 
+`MENTION_AS_PREFIX`
+- Whether to allow using bot mention as prefix
+
+`ENABLE_SLASH_COMMANDS`
+- Whether to register slash commands
+
+`ENABLE_BUTTON_PLUGIN`
+- Whether to enable button plugin
+
 `EMBED_COLOR`
 - Setting for embed color. Use a color hex picker to get your value and replace after'0x' with desired hex code ex. `'#ff0188' >> '0xff0188'`
 
