@@ -3,9 +3,10 @@ Found in `/config/config.py`
 
 ## Global Settings
 
+Most of these settings can be overridden using environment variables.
+
 `BOT_TOKEN`
 - Your bot's authentication token for connecting to Discord. Do not share this with anyone.
-By default it's loaded from `BOT_TOKEN` environment variable.
 
 `SPOTIFY_ID & SPOTIFY_SECRET`
 - Your bot's authentication tokens for connecting to Spotify. Do not share this with anyone.
