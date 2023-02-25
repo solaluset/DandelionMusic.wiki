@@ -1,9 +1,9 @@
 # Bot Configuration Options
-Found in `/config/config.py`
+Found in `config.json` and `/config/config.py`
 
 ## Global Settings
 
-Most of these settings can be overridden using environment variables.
+Most of these settings can be overridden using config.json and environment variables.
 
 `BOT_TOKEN`
 - Your bot's authentication token for connecting to Discord. Do not share this with anyone.
