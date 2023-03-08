@@ -6,17 +6,24 @@ Settings are now stored in `settings.db` by default.
 
 Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 
+Do not provide a value to optional setting if you want to unset it.
+
 ## Setting Details
 
 `command_channel`
 - The text or voice channel to use for bot commands. When this is set, the bot will only accept commands from this channel.
 - Given value must be a valid text channel name/mention/id.
-- Other values: unset
+- Optional
 
 `start_voice_channel`
 - The voice channel the bot will join on start. By default the bot will join the first voice channel.
 - Given value must be a valid voice channel name/mention/id.
-- Other values: unset
+- Optional
+
+`dj_role`
+- Members with this role will have full permissions for music commands.
+- Given value must be a valid role name/mention/id.
+- Optional
 
 `user_must_be_in_vc`
 - Determines if the user must be in the voice channel to use commands.
@@ -25,7 +32,7 @@ Replace with your set command prefix. Aliases include `d!setting` and `d!set`
 `button_emote`
 - Emote to use for the button play feature. Button play will be disabled until this is set.
 - Given value can be any standard or guild emote.
-- Other values: unset (disables button play feature)
+- Optional (disables button play feature if not set)
 
 `default_volume`
 - The default volume setting
