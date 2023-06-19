@@ -3,7 +3,7 @@ Found in `config.json` and `/config/config.py`
 
 ## Global Settings
 
-Most of these settings can be overridden using config.json and environment variables.
+All of these settings can be overridden using config.json and environment variables.
 
 `BOT_TOKEN`
 - Your bot's authentication token for connecting to Discord. Do not share this with anyone.
@@ -32,7 +32,7 @@ Most of these settings can be overridden using config.json and environment varia
 `MAX_SONG_PRELOAD`
 - Setting for the maximum amount of songs to preload and show in the queue command. Maximum value of 25.
 
-`DATABASE`
+`DATABASE_URL`
 - For advanced users. Database used as settings storage.
 Defaults to sqlite `settings.db` file, but any SQL Alchemy-supported async-compatible url may be used.
 Table will be created automatically, and data from legacy `settings.json` (if present) will be moved to DB.
@@ -43,7 +43,7 @@ Table will be created automatically, and data from legacy `settings.json` (if pr
 `VC_TIMEOUT`
 - The VC timeout (seconds) Integer value
 
-`VC_TIMOUT_DEFAULT`
+`VC_TIMEOUT_DEFAULT`
 - The default guild template setting for VC timeout. True/False (True= yes, timeout False= no timeout)
 
 `ALLOW_VC_TIMEOUT_EDIT`
