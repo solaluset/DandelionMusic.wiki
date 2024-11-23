@@ -59,4 +59,8 @@ Table will be created automatically, and data from legacy `settings.json` (if pr
 ## Custom Cookies
 Found in `\config\cookies\cookies.txt`
 
-The default cookies file used when performing searches and loading content. If you are having trouble loading a site, export the cookies from your web browser and paste the Netscape format export contents in this file. Restart the bot.
+The default cookies file used when performing searches and loading content. If you are having trouble loading a site, export the cookies from your web browser in the Netscape format and put into this file. Restart the bot.
+
+You can use this extension for Chrome: https://chromewebstore.google.com/detail/get-cookiestxt-clean/ahmnmhfbokciafffnknlekllgcnafnie
+
+Or this one for Firefox: https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/
