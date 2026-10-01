@@ -30,13 +30,13 @@ Do not provide a value to optional setting if you want to unset it.
 - Given value must be `true` or `false`.
 
 `button_emote`
-- Emote to use for the button play feature. Button play will be disabled until this is set.
-- Given value can be any standard or guild emote.
-- Optional (disables button play feature if not set)
+- Was used to add a track by reacting to message.
+- Has no effect now.
+- Use `play` from message context menu instead.
 
 `default_volume`
 - The default volume setting
-- Given value must be a valid number 0-100
+- Given value must be a valid number 0-200
 
 `vc_timeout`
 - Enable or disable the VC timeout feature
@@ -45,3 +45,7 @@ Do not provide a value to optional setting if you want to unset it.
 `announce_songs`
 - Enable or disable announcing of every song that starts playing.
 - Given value must be `true` or `false`.
+
+`dj_only`
+- If set, only users with `dj_role` and admins will be able to use the bot.
+- `true`/`false`.

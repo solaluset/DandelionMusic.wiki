@@ -34,7 +34,7 @@ All of these settings can be overridden using config.json and environment variab
 
 `DATABASE_URL`
 - For advanced users. Database used as settings storage.
-Defaults to sqlite `settings.db` file, but any SQL Alchemy-supported async-compatible url may be used.
+Defaults to sqlite `settings.db` file, but any async-compatible url supported by SQLAlchemy may be used.
 Table will be created automatically, and data from legacy `settings.json` (if present) will be moved to DB.
 
 `GLOBAL_DISABLE_AUTOJOIN_VC`
@@ -48,7 +48,6 @@ Table will be created automatically, and data from legacy `settings.json` (if pr
 
 `ALLOW_VC_TIMEOUT_EDIT`
 - Allow or disallow the per guild setting change. True/False
-
 
 `COOKIE_PATH`
 - The path to the cookies.txt file the bot will use when making web requests. 
